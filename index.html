@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘的宇宙運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 宇宙星象占卜 ✨</h1>
+            <p>聆聽宇宙的低語，揭開你今日的專屬運勢</p>
+        </header>
+
+        <main>
+            <div id="draw-section">
+                <button id="draw-btn" class="mystic-btn">抽取今日運勢</button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="stars">✨🌟✨</div>
+                <p>正在解讀星象...</p>
+            </div>
+
+            <div id="result-section" class="hidden">
+                <h2 id="result-name"></h2>
+                <p id="result-desc" class="desc"></p>
+                
+                <div class="categories">
+                    <div class="category">
+                        <span class="icon">💼 工作：</span>
+                        <span id="res-work"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">📚 學業：</span>
+                        <span id="res-study"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">❤️ 愛情：</span>
+                        <span id="res-love"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">💰 金錢：</span>
+                        <span id="res-money"></span>
+                    </div>
+                </div>
+
+                <p id="result-conclusion" class="conclusion"></p>
+                
+                <button id="reset-btn" class="mystic-btn secondary">再占卜一次</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
